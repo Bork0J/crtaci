@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRT@CI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    color:white;
+    text-align:center;
+
+    background:
+        linear-gradient(rgba(5,5,20,.45),rgba(5,5,20,.7)),
+        url("bckgrnd.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    padding:40px;
+    border-radius:28px;
+    background:rgba(10,10,20,.45);
+    backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,.08);
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.logo{
+    font-size:3.5rem;
+    font-weight:800;
+    margin-bottom:16px;
+}
+
+.logo .accent{
+    color:#b16cff;
+}
+
+.subtitle{
+    color:#c8b6ff;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:.85rem;
+    margin-bottom:18px;
+}
+
+h1{
+    font-size:3rem;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.highlight{
+    color:#b16cff;
+    display:block;
+}
+
+.description{
+    color:#e0e0e0;
+    font-size:1.15rem;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+.install-btn{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    font-weight:700;
+    font-size:1.1rem;
+    padding:18px 42px;
+    border-radius:16px;
+    background:linear-gradient(135deg,#8a2be2,#b16cff);
+    box-shadow:0 0 30px rgba(177,108,255,.45);
+    transition:.2s;
+}
+
+.install-btn:hover{
+    transform:translateY(-2px);
+}
+
+.footer-text{
+    margin-top:40px;
+    color:#c8c8c8;
+    line-height:1.8;
+    font-size:.95rem;
+}
+
+.donate-btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:14px 28px;
+    border-radius:14px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    transition:.2s;
+}
+
+.donate-btn:hover{
+    background:rgba(177,108,255,.2);
+    border-color:rgba(177,108,255,.5);
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:30px 22px;
+    }
+
+    h1{
+        font-size:2.2rem;
+    }
+
+    .logo{
+        font-size:2.7rem;
+    }
+
+    .description{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        CRT<span class="accent">@</span>CI
+    </div>
+
+    <div class="subtitle">
+        Sinhronizovani sadržaj za celu porodicu
+    </div>
+
+    <h1>
+        Sinhronizovani crtaći
+        <span class="highlight">porodični filmovi i animirane serije</span>
+    </h1>
+
+    <p class="description">
+        Sinkronizirani crtići, animirane serije i porodični filmovi na jednom mestu.
+    </p>
+	<p class="description">
+		Sadržaj na Srpskom
+		<img src="https://flagcdn.com/w20/rs.png" alt="RS">
+		/
+		Hrvatskom
+		<img src="https://flagcdn.com/w20/hr.png" alt="HR">
+		jeziku.
+	</p>
+
+    <a class="install-btn"
+       href="stremio://crtaci.crtaci.workers.dev/manifest.json">
+        Instaliraj
+    </a>
+
+    <div class="footer-text">
+        CRT@CI za vas pronalazi i organizuje sadržaj na jednom mestu, dok kontrolu nad njim zadržavaju originalni izvori.
+        Kako bi pomogao da i dalje ostane bez reklama i bez ograničenja, možeš podržati projekat donacijom na:
+        <br>
+
+        <a class="donate-btn"
+           href="https://paypal.me/crtatci"
+           target="_blank">
+            ❤️ Podrži
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
