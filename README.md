@@ -6,8 +6,12 @@ Sinhronizovani crtaći, porodični filmovi i animirane serije na jednom mestu.
 
 Instaliraj dodatak u Stremio ili Nuvio:
 
-[📺 Instaliraj CRT@CI](stremio://crtaci.crtaci.workers.dev/manifest.json)
+[📺 Instaliraj CRT@CI](https://crtaci.crtaci.workers.dev/manifest.json)
 
+ili kopiraj url:
+```text
+stremio://crtaci.crtaci.workers.dev/manifest.json
+```
 ## Šta je CRT@CI?
 
 CRT@CI za vas pronalazi i organizuje sadržaj na jednom mestu, dok kontrolu nad njim zadržavaju originalni izvori.
