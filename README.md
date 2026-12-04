@@ -4,7 +4,7 @@ Sinhronizovani crtaći, porodični filmovi i animirane serije na jednom mestu.
 
 ## Instalacija
 
-Instaliraj dodatak u Stremio:
+Instaliraj dodatak u Stremio ili Nuvio:
 
 [📺 Instaliraj CRT@CI](stremio://crtaci.crtaci.workers.dev/manifest.json)
 
