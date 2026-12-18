@@ -31,7 +31,7 @@ CRT@CI ne hostuje niti distribuira sadržaj. Sav sadržaj ostaje u vlasništvu i
 
 Kako bi pomogao da CRT@CI i dalje ostane bez reklama i bez ograničenja, možeš podržati projekat donacijom:
 
-❤️ **[Podrži projekat](https://paypal.me/borkoj)**
+❤️ **[Podrži projekat](https://paypal.me/crtatci)**
 
 ---
 
